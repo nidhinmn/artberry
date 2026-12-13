@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artberry — Handmade Paintings &amp; Crafts</title>
+  <meta name="description" content="Artberry — original paintings, handmade crafts and custom pieces. Browse the collection and order directly on WhatsApp." />
+  <meta name="theme-color" content="#5A0E1B" />
+  <meta property="og:title" content="Artberry — Handmade Paintings & Crafts" />
+  <meta property="og:description" content="Original paintings, handmade crafts and custom pieces. Order on WhatsApp." />
+  <meta property="og:image" content="assets/img/logo.png" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Artberry home">
+        <img src="assets/img/logo.png" alt="" class="brand__logo" width="30" height="40" />
+        <span class="brand__name">Artberry</span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Main">
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#process">How to order</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn--small btn--wine nav__cta" data-wa="Hi Artberry! I'd love to know more about your work." href="#">
+        <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Chat
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Painter · Crafter · Maker</p>
+          <h1 class="hero__title reveal">
+            Art that's <em>ripe</em><br/> with feeling.
+          </h1>
+          <p class="hero__lead reveal">
+            Original paintings and handmade crafts by Artberry — each piece made slowly,
+            by hand, to bring a little warmth to your walls, your shelves and the people you love.
+          </p>
+          <div class="hero__actions reveal">
+            <a href="#collection" class="btn btn--wine">Explore the collection</a>
+            <a href="#" class="btn btn--ghost" data-wa="Hi Artberry! I'd like to place a custom order.">Request a custom piece</a>
+          </div>
+          <ul class="hero__notes reveal">
+            <li><span>✦</span> Handmade, one of a kind</li>
+            <li><span>✦</span> Custom orders welcome</li>
+            <li><span>✦</span> Order directly on WhatsApp</li>
+          </ul>
+        </div>
+
+        <div class="hero__art reveal" aria-hidden="true">
+          <div class="hero__disc"></div>
+          <svg class="hero__ring" viewBox="0 0 200 200">
+            <defs><path id="circlePath" d="M100,100 m-82,0 a82,82 0 1,1 164,0 a82,82 0 1,1 -164,0" /></defs>
+            <text><textPath href="#circlePath">ARTBERRY ✦ PAINTINGS ✦ CRAFTS ✦ CUSTOM GIFTS ✦ </textPath></text>
+          </svg>
+          <img src="assets/img/logo.png" alt="" class="hero__cherry" />
+          <div class="hero__chip hero__chip--a">Handmade ♥</div>
+          <div class="hero__chip hero__chip--b">Made to order</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Acrylic Paintings</span><i>✦</i><span>Watercolours</span><i>✦</i><span>Resin Art</span><i>✦</i>
+        <span>Embroidery</span><i>✦</i><span>Hand-painted Decor</span><i>✦</i><span>Custom Portraits</span><i>✦</i>
+        <span>Acrylic Paintings</span><i>✦</i><span>Watercolours</span><i>✦</i><span>Resin Art</span><i>✦</i>
+        <span>Embroidery</span><i>✦</i><span>Hand-painted Decor</span><i>✦</i><span>Custom Portraits</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ COLLECTION ============ -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow reveal">The Collection</p>
+            <h2 class="section__title reveal">Fresh from the <em>studio</em></h2>
+          </div>
+          <div class="filters reveal" role="tablist" aria-label="Filter products" id="filters">
+            <button class="chip is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="chip" data-filter="Paintings" role="tab" aria-selected="false">Paintings</button>
+            <button class="chip" data-filter="Crafts" role="tab" aria-selected="false">Crafts</button>
+            <button class="chip" data-filter="Custom" role="tab" aria-selected="false">Custom</button>
+          </div>
+        </div>
+
+        <div class="grid" id="productGrid" aria-live="polite"></div>
+
+        <p class="grid__note reveal">Don't see quite what you're after? <a href="#" data-wa="Hi Artberry! I'm looking for something specific — can we chat?">Message Artberry</a> — most pieces can be made in your colours and size.</p>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__frame">
+            <img src="assets/img/products/golden-hour.svg" alt="" />
+          </div>
+          <div class="about__badge">
+            <img src="assets/img/logo.png" alt="" />
+            <span>Made with<br/>heart</span>
+          </div>
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow eyebrow--light reveal">About Artberry</p>
+          <h2 class="section__title section__title--light reveal">Small studio,<br/><em>big</em> love for colour.</h2>
+          <p class="reveal">
+            Artberry is the creative home of an artist who paints, stitches, pours and crafts —
+            all by hand. From canvases for your living room to tiny gifts that make someone smile,
+            every piece starts with a sketch and ends with a lot of care.
+          </p>
+          <p class="reveal">
+            No two pieces are exactly alike. If you have an idea, a colour palette, a photo of a
+            beloved pet or a space that needs something special, Artberry would love to create it for you.
+          </p>
+          <ul class="about__list reveal">
+            <li><strong>Paintings</strong><span>Acrylic, watercolour &amp; oil</span></li>
+            <li><strong>Crafts</strong><span>Resin, embroidery &amp; décor</span></li>
+            <li><strong>Custom</strong><span>Portraits, gifts &amp; names</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow reveal">How to order</p>
+          <h2 class="section__title reveal">Three easy <em>steps</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <h3>Pick a piece</h3>
+            <p>Browse the collection and tap <strong>Enquire</strong> on anything you love — or describe your own idea.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <h3>Chat on WhatsApp</h3>
+            <p>Confirm availability, size, colours, price and delivery details directly with Artberry.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <h3>Made &amp; delivered</h3>
+            <p>Your piece is carefully finished, packed with love and sent your way.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__copy">
+          <p class="eyebrow eyebrow--light reveal">Say hello</p>
+          <h2 class="contact__title reveal">Let's make something <em>beautiful</em> together.</h2>
+          <p class="reveal">Questions, orders or custom ideas — the quickest way to reach Artberry is WhatsApp.</p>
+          <a href="#" class="contact__wa reveal" data-wa="Hi Artberry! 👋">
+            <span class="contact__wa-ico"><svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg></span>
+            <span>
+              <small>WhatsApp</small>
+              <strong>+91 88916 15271</strong>
+            </span>
+            <span class="contact__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <h3>Send a quick message</h3>
+          <p class="form__hint">This opens WhatsApp with your message ready to send.</p>
+          <label class="field">
+            <span>Your name</span>
+            <input type="text" name="name" autocomplete="name" required placeholder="e.g. Priya" />
+          </label>
+          <label class="field">
+            <span>I'm interested in</span>
+            <select name="topic">
+              <option>A painting</option>
+              <option>A handmade craft</option>
+              <option>A custom order / gift</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" required placeholder="Tell Artberry what you have in mind…"></textarea>
+          </label>
+          <p class="form__error" id="formError" role="alert"></p>
+          <button type="submit" class="btn btn--wine btn--block">
+            <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Send on WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="brand brand--light">
+        <img src="assets/img/logo.png" alt="" class="brand__logo" width="30" height="40" />
+        <span class="brand__name">Artberry</span>
+      </a>
+      <p>Handmade paintings &amp; crafts · Made with heart</p>
+      <p class="footer__copy">© <span id="year"></span> Artberry. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="fab" data-wa="Hi Artberry! 👋" aria-label="Chat with Artberry on WhatsApp">
+    <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- Product quick view -->
+  <dialog class="modal" id="modal" aria-labelledby="modalTitle">
+    <button class="modal__close" id="modalClose" aria-label="Close">×</button>
+    <div class="modal__grid">
+      <div class="modal__img"><img id="modalImg" alt="" /></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="modalCat"></p>
+        <h3 id="modalTitle"></h3>
+        <p class="modal__medium" id="modalMedium"></p>
+        <p id="modalDesc"></p>
+        <p class="modal__price" id="modalPrice"></p>
+        <a href="#" class="btn btn--wine btn--block" id="modalWa" target="_blank" rel="noopener">
+          <svg class="ico" aria-hidden="true"><use href="#i-wa"/></svg> Enquire on WhatsApp
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Icons -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/>
+    </symbol>
+  </svg>
+
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
